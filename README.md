@@ -1,4 +1,4 @@
-# Sistema de Chamados SEDCON
+# Sistema de Chamados
 
 Sistema de chamados técnicos da SEDCON/PROCON-RJ: cadastro, atualização de status, definição de prioridade, atribuição de técnico e histórico de auditoria.
 
